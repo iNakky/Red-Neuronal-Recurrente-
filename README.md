@@ -1,6 +1,6 @@
 # Generador de Texto con Red Neuronal Recurrente (RNN - LSTM) 🧠🤖
 
-Proyecto de Deep Learning desarrollado en el módulo de **Ampliación de Programación** para el 2º año del Grado Superior en Desarrollo de Aplicaciones Web (DAW). Consiste en la implementación desde cero de una red neuronal recurrente del subtipo **LSTM (Long Short-Term Memory)** entrenada para modelar y generar texto narrativo de forma autónoma a partir de secuencias lingüísticas.
+Proyecto de Deep Learning. Consiste en la implementación desde cero de una red neuronal recurrente del subtipo **LSTM (Long Short-Term Memory)** entrenada para modelar y generar texto narrativo de forma autónoma a partir de secuencias lingüísticas.
 
 ## 🎯 Objetivo del Proyecto
 El sistema aborda el procesamiento del lenguaje natural (NLP) tratando el texto como una **serie temporal de palabras**. Tras ser entrenado con un dataset narrativo de ~50,000 caracteres (ambientado en el universo de Pandora), el modelo es capaz de predecir la palabra subsiguiente con mayor probabilidad estadística en base a una frase inicial (*seed text*), manteniendo la coherencia de estilo y la estructura gramatical del corpus original.
